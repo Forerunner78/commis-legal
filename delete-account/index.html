@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commis — Delete your account</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #3D2B1F; background: #FFF8F0; padding: 2rem 1rem; }
+    .container { max-width: 720px; margin: 0 auto; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 2rem; }
+    .lang-buttons { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .lang-btn { background: transparent; border: 2px solid #C67B4B; color: #C67B4B; padding: 0.35rem 0.7rem; border-radius: 8px; cursor: pointer; font-size: 0.9rem; transition: all 0.2s; }
+    .lang-btn.active, .lang-btn:hover { background: #C67B4B; color: white; }
+    .doc-buttons { display: flex; gap: 0.4rem; }
+    .doc-btn { background: transparent; border: 2px solid #8B5E3C; color: #8B5E3C; padding: 0.35rem 0.9rem; border-radius: 8px; cursor: pointer; font-size: 0.9rem; font-weight: 600; transition: all 0.2s; }
+    .doc-btn.active, .doc-btn:hover { background: #8B5E3C; color: white; }
+    h1 { font-size: 1.8rem; color: #8B5E3C; margin-bottom: 0.5rem; }
+    .subtitle { color: #8C7B6B; margin-bottom: 2rem; }
+    h2 { font-size: 1.2rem; color: #C67B4B; margin-top: 2rem; margin-bottom: 0.5rem; }
+    p, li { margin-bottom: 0.5rem; }
+    ul, ol { padding-left: 1.5rem; }
+    .section { margin-bottom: 1.5rem; }
+    a { color: #C67B4B; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="controls">
+    <div class="lang-buttons">
+      <button class="lang-btn active" onclick="setLang('fr')">&#127467;&#127479; FR</button>
+      <button class="lang-btn" onclick="setLang('en')">&#127468;&#127463; EN</button>
+      <button class="lang-btn" onclick="setLang('de')">&#127465;&#127466; DE</button>
+      <button class="lang-btn" onclick="setLang('es')">&#127466;&#127480; ES</button>
+    </div>
+  </div>
+  <div id="delete-fr" class="doc-section">
+    <h1>Supprimer votre compte Commis</h1>
+    <p class="subtitle">Application Commis, publiée par ARDigital</p>
+    <div class="section"><h2>Depuis l’application</h2><ol><li>Ouvrez <strong>Réglages</strong>, puis la rubrique <strong>Compte</strong>.</li><li>Touchez <strong>Supprimer mon compte</strong> (ou <strong>Supprimer mes données</strong> si vous n’êtes pas connecté avec Google).</li><li>Confirmez. L’effacement est immédiat et définitif.</li></ol><p>Disponible à partir de la version 1.2.2.</p></div>
+    <div class="section"><h2>Sans l’application</h2><p>Écrivez à <a href="mailto:ardigital.make@gmail.com?subject=Supprimer%20mon%20compte%20Commis">ardigital.make@gmail.com</a> depuis l’adresse de votre compte Google, avec pour objet « Supprimer mon compte Commis ». Nous effaçons le compte et ses données sous un mois et vous le confirmons. Sans connexion Google, votre compte invité ne porte ni nom ni e-mail et nous ne pouvons pas le retrouver : utilisez alors l’application.</p></div>
+    <div class="section"><h2>Ce qui est effacé</h2><ul><li>Le compte : identifiant, nom, e-mail et photo de profil</li><li>Les recettes, les réglages et les compteurs enregistrés sur nos serveurs</li><li>Depuis l’application : les recettes, photos et conversations de l’appareil</li></ul></div>
+    <div class="section"><h2>Ce qui peut rester</h2><ul><li>Les données d’achat, conservées par Google Play et RevenueCat</li><li>Les contenus envoyés à Google Gemini : 55 jours</li><li>Les rapports d’erreur (90 jours au plus) et les statistiques d’utilisation (14 mois au plus)</li><li>Le nombre de scans et de questions du mois, sur votre appareil, pour éviter les abus</li></ul></div>
+    <div class="section"><h2>Abonnement Premium</h2><p>Supprimer votre compte ne résilie pas l’abonnement. Résiliez-le dans <a href="https://play.google.com/store/account/subscriptions">Google Play, rubrique Abonnements</a>.</p></div>
+  </div>
+  <div id="delete-en" class="doc-section hidden">
+    <h1>Delete your Commis account</h1>
+    <p class="subtitle">Commis app, published by ARDigital</p>
+    <div class="section"><h2>From the app</h2><ol><li>Open <strong>Settings</strong>, then the <strong>Account</strong> section.</li><li>Tap <strong>Delete my account</strong> (or <strong>Delete my data</strong> if you have not signed in with Google).</li><li>Confirm. Erasure is immediate and permanent.</li></ol><p>Available from version 1.2.2.</p></div>
+    <div class="section"><h2>Without the app</h2><p>Write to <a href="mailto:ardigital.make@gmail.com?subject=Delete%20my%20Commis%20account">ardigital.make@gmail.com</a> from the address of your Google account, with the subject “Delete my Commis account”. We erase the account and its data within one month and confirm it to you. Without a Google sign-in, your guest account has no name or email and we cannot find it: please use the app.</p></div>
+    <div class="section"><h2>What is erased</h2><ul><li>The account: identifier, name, email and profile picture</li><li>Recipes, settings and counters stored on our servers</li><li>From the app: the recipes, photos and conversations on the device</li></ul></div>
+    <div class="section"><h2>What may remain</h2><ul><li>Purchase data, kept by Google Play and RevenueCat</li><li>Content sent to Google Gemini: 55 days</li><li>Error reports (90 days at most) and usage statistics (14 months at most)</li><li>This month’s number of scans and questions, on your device, to prevent abuse</li></ul></div>
+    <div class="section"><h2>Premium subscription</h2><p>Deleting your account does not cancel the subscription. Cancel it in <a href="https://play.google.com/store/account/subscriptions">Google Play, under Subscriptions</a>.</p></div>
+  </div>
+  <div id="delete-de" class="doc-section hidden">
+    <h1>Commis-Konto löschen</h1>
+    <p class="subtitle">App Commis, veröffentlicht von ARDigital</p>
+    <div class="section"><h2>In der App</h2><ol><li>Öffnen Sie <strong>Einstellungen</strong> und dann den Bereich <strong>Konto</strong>.</li><li>Tippen Sie auf <strong>Mein Konto löschen</strong> (oder <strong>Meine Daten löschen</strong>, wenn Sie nicht mit Google angemeldet sind).</li><li>Bestätigen Sie. Die Löschung erfolgt sofort und endgültig.</li></ol><p>Verfügbar ab Version 1.2.2.</p></div>
+    <div class="section"><h2>Ohne die App</h2><p>Schreiben Sie von der Adresse Ihres Google-Kontos an <a href="mailto:ardigital.make@gmail.com?subject=Mein%20Commis-Konto%20l%C3%B6schen">ardigital.make@gmail.com</a>, Betreff „Mein Commis-Konto löschen“. Wir löschen das Konto und seine Daten innerhalb eines Monats und bestätigen es Ihnen. Ohne Google-Anmeldung hat Ihr Gastkonto weder Namen noch E-Mail-Adresse und wir können es nicht finden: Nutzen Sie dann bitte die App.</p></div>
+    <div class="section"><h2>Was gelöscht wird</h2><ul><li>Das Konto: Kennung, Name, E-Mail-Adresse und Profilbild</li><li>Rezepte, Einstellungen und Zähler auf unseren Servern</li><li>In der App: Rezepte, Fotos und Unterhaltungen auf dem Gerät</li></ul></div>
+    <div class="section"><h2>Was bestehen bleiben kann</h2><ul><li>Kaufdaten, aufbewahrt von Google Play und RevenueCat</li><li>An Google Gemini gesendete Inhalte: 55 Tage</li><li>Fehlerberichte (höchstens 90 Tage) und Nutzungsstatistiken (höchstens 14 Monate)</li><li>Die Anzahl der Scans und Fragen dieses Monats auf Ihrem Gerät, um Missbrauch zu verhindern</li></ul></div>
+    <div class="section"><h2>Premium-Abo</h2><p>Das Löschen Ihres Kontos kündigt das Abo nicht. Kündigen Sie es in <a href="https://play.google.com/store/account/subscriptions">Google Play unter „Abos“</a>.</p></div>
+  </div>
+  <div id="delete-es" class="doc-section hidden">
+    <h1>Eliminar su cuenta de Commis</h1>
+    <p class="subtitle">Aplicación Commis, publicada por ARDigital</p>
+    <div class="section"><h2>Desde la aplicación</h2><ol><li>Abra <strong>Ajustes</strong> y luego el apartado <strong>Cuenta</strong>.</li><li>Toque <strong>Eliminar mi cuenta</strong> (o <strong>Eliminar mis datos</strong> si no ha iniciado sesión con Google).</li><li>Confirme. La eliminación es inmediata y definitiva.</li></ol><p>Disponible a partir de la versión 1.2.2.</p></div>
+    <div class="section"><h2>Sin la aplicación</h2><p>Escriba a <a href="mailto:ardigital.make@gmail.com?subject=Eliminar%20mi%20cuenta%20de%20Commis">ardigital.make@gmail.com</a> desde la dirección de su cuenta de Google, con el asunto «Eliminar mi cuenta de Commis». Borramos la cuenta y sus datos en el plazo de un mes y se lo confirmamos. Sin iniciar sesión con Google, su cuenta de invitado no tiene nombre ni correo y no podemos encontrarla: utilice entonces la aplicación.</p></div>
+    <div class="section"><h2>Qué se borra</h2><ul><li>La cuenta: identificador, nombre, correo electrónico y foto de perfil</li><li>Las recetas, los ajustes y los contadores guardados en nuestros servidores</li><li>Desde la aplicación: las recetas, fotos y conversaciones del dispositivo</li></ul></div>
+    <div class="section"><h2>Qué puede permanecer</h2><ul><li>Los datos de compra, conservados por Google Play y RevenueCat</li><li>Los contenidos enviados a Google Gemini: 55 días</li><li>Los informes de errores (90 días como máximo) y las estadísticas de uso (14 meses como máximo)</li><li>El número de escaneos y preguntas del mes, en su dispositivo, para evitar abusos</li></ul></div>
+    <div class="section"><h2>Suscripción Premium</h2><p>Eliminar su cuenta no cancela la suscripción. Cancélela en <a href="https://play.google.com/store/account/subscriptions">Google Play, en Suscripciones</a>.</p></div>
+  </div>
+</div>
+<script>
+  var LANGS = ['fr', 'en', 'de', 'es'];
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    LANGS.forEach(function (l, i) {
+      document.getElementById('delete-' + l).classList.toggle('hidden', l !== lang);
+      document.querySelectorAll('.lang-btn')[i].classList.toggle('active', l === lang);
+    });
+  }
+  var preferred = (navigator.language || 'fr').slice(0, 2);
+  setLang(LANGS.indexOf(preferred) >= 0 ? preferred : 'en');
+</script>
+</body>
+</html>
